@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#16233c">
+<title>Памятки курсанту — Профразвитие</title>
+<meta name="description" content="Три памятки курсанту на один лист А4: требования и документы, порядок сдачи экзамена и получение удостоверения тракториста-машиниста.">
+<link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/home.css">
+<style>
+  .memo-list { display: grid; gap: 14px; margin-top: 6px; }
+  .memo-item {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr) auto;
+    gap: 20px;
+    align-items: center;
+    padding: 22px 24px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color .18s, box-shadow .18s, transform .18s;
+  }
+  .memo-item:hover {
+    border-color: #c8d9f0;
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+  }
+  .memo-item .no {
+    width: 64px; height: 64px;
+    display: grid; place-items: center;
+    border-radius: 14px;
+    background: var(--orange-soft);
+    color: var(--orange);
+    font-size: 21px; font-weight: 700;
+  }
+  .memo-item:nth-child(2) .no { background: var(--blue-soft); color: var(--blue); }
+  .memo-item:nth-child(3) .no { background: #eaf7f1; color: var(--green); }
+  .memo-item h2 { margin: 0; font-size: 18.5px; letter-spacing: -.02em; }
+  .memo-item p { margin: 5px 0 0; color: var(--muted); font-size: 14.5px; max-width: 62ch; }
+  .memo-item .go { color: var(--blue); font-weight: 600; font-size: 14.5px; white-space: nowrap; }
+  @media (max-width: 720px) {
+    .memo-item { grid-template-columns: 48px minmax(0, 1fr); gap: 14px; padding: 18px; }
+    .memo-item .no { width: 48px; height: 48px; font-size: 17px; border-radius: 11px; }
+    .memo-item .go { grid-column: 2; }
+  }
+  .note {
+    margin-top: 26px; padding: 16px 20px;
+    background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--orange);
+    border-radius: 12px; color: var(--muted); font-size: 13.8px; line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#list">К памяткам</a>
+<header class="site-header" id="header">
+  <div class="site-header-in">
+    <a class="brand" href="../index.html">
+      <img class="brand-mark" src="../assets/img/logo.svg" alt="" width="38" height="38">
+      <span class="brand-text">Профразвитие<small>Тракторы и самоходные машины</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="../bilety/index.html">Билеты <span class="nav-count">4 450</span></a>
+      <a href="../professii/index.html">Профессии <span class="nav-count">17</span></a>
+      <a href="index.html" aria-current="page">Памятки <span class="nav-count">3</span></a>
+    </nav>
+    <a class="header-cta" href="../bilety/index.html">Начать подготовку</a>
+    <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="header">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+<main class="wrap">
+  <div class="page-head">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a href="../index.html">Главная</a><span>/</span>Памятки
+    </nav>
+    <h1>Памятки курсанту</h1>
+    <p>Три документа, которые стоит держать под рукой перед экзаменом Гостехнадзора.
+       Каждая памятка свёрстана на один лист А4 — открывайте и печатайте.</p>
+  </div>
+
+  <div class="memo-list" id="list">
+    <a class="memo-item" href="01-dokumenty.html">
+      <span class="no">01</span>
+      <span><h2>Требования и документы</h2><p>Возраст и стаж по категориям, медсправка 071/у, онлайн-тренажёр и чек-лист документов на экзамен.</p></span>
+      <span class="go">Открыть →</span>
+    </a>
+    <a class="memo-item" href="02-ekzamen.html">
+      <span class="no">02</span>
+      <span><h2>Порядок сдачи экзамена</h2><p>Теория и практика: алгоритм в экзаменационном классе, количество вопросов, время и действия после экзамена.</p></span>
+      <span class="go">Открыть →</span>
+    </a>
+    <a class="memo-item" href="03-udostoverenie.html">
+      <span class="no">03</span>
+      <span><h2>Получение удостоверения</h2><p>Пять этапов: документы, доставка, госпошлина 500 ₽, подача в МФЦ и получение УТМ.</p></span>
+      <span class="go">Открыть →</span>
+    </a>
+  </div>
+
+  <p class="note">Памятки составлены по материалам учебного центра. Перед подачей документов
+     уточняйте актуальные требования в Гостехнадзоре и МФЦ.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="footer-brand" href="../index.html">
+      <img class="brand-mark" src="../assets/img/logo.svg" alt="" width="34" height="34" style="width:34px;height:34px">
+      <span>Профразвитие<small>учебные материалы для самоходных машин</small></span>
+    </a>
+    <nav class="footer-links" aria-label="Разделы сайта">
+      <a href="../bilety/index.html">Билеты</a>
+      <a href="../professii/index.html">Профессии</a>
+      <a href="../pamyatki/index.html">Памятки</a>
+    </nav>
+    <div class="footer-note">
+      <span>© Профразвитие, 2026</span>
+      <span>Памятки составлены по материалам учебного центра</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

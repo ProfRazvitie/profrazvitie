@@ -1,0 +1,240 @@
+/* Профразвитие — общая шапка и подвал для страниц разделов.
+   Классы с префиксом pf-, чтобы не конфликтовать со стилями самих разделов. */
+
+:root {
+  --pf-navy: #16233c;
+  --pf-blue: #2457c5;
+  --pf-blue-soft: #eef3ff;
+  --pf-orange: #e2742a;
+  --pf-line: #e4eaf2;
+  --pf-ink: #152132;
+  --pf-muted: #657286;
+  --pf-font: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.pf-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, .9);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--pf-line);
+  font-family: var(--pf-font);
+}
+
+.pf-header-in {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.pf-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: var(--pf-ink);
+  flex-shrink: 0;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.pf-brand:hover { text-decoration: none; }
+
+.pf-mark {
+  width: 38px;
+  height: 38px;
+  display: block;
+  flex-shrink: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.pf-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  font-size: 16.5px;
+}
+
+.pf-brand-text small {
+  font-weight: 400;
+  font-size: 11.5px;
+  color: var(--pf-muted);
+  margin-top: 2px;
+  letter-spacing: .01em;
+}
+
+.pf-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.pf-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  color: var(--pf-ink);
+  font-size: 14.5px;
+  font-weight: 500;
+  padding: 8px 13px;
+  border-radius: 9px;
+  white-space: nowrap;
+  transition: background .15s, color .15s;
+}
+.pf-nav a:hover { background: var(--pf-blue-soft); color: var(--pf-blue); text-decoration: none; }
+.pf-nav a[aria-current="page"] { background: var(--pf-blue-soft); color: var(--pf-blue); }
+
+.pf-count {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--pf-muted);
+  background: #eef1f6;
+  border-radius: 999px;
+  padding: 1px 7px;
+}
+
+.pf-cta {
+  display: inline-block;
+  text-decoration: none;
+  background: var(--pf-navy);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 9px 16px;
+  border-radius: 10px;
+  white-space: nowrap;
+  transition: background .15s;
+}
+.pf-cta:hover { background: var(--pf-blue); text-decoration: none; }
+
+.pf-toggle {
+  display: none;
+  margin-left: auto;
+  background: #fff;
+  border: 1px solid var(--pf-line);
+  border-radius: 10px;
+  padding: 8px 10px;
+  cursor: pointer;
+  color: var(--pf-ink);
+}
+.pf-toggle svg { display: block; }
+
+@media (max-width: 900px) {
+  .pf-nav, .pf-cta { display: none; }
+  .pf-toggle { display: block; }
+  .pf-header-in { gap: 12px; }
+
+  .pf-header.open .pf-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    background: #fff;
+    border-bottom: 1px solid var(--pf-line);
+    padding: 10px 20px 16px;
+    margin: 0;
+    gap: 2px;
+    box-shadow: 0 10px 24px -18px rgba(15, 32, 56, .35);
+  }
+  .pf-header.open .pf-nav a { padding: 12px 10px; }
+  .pf-header.open .pf-cta { display: block; margin: 8px 0 0; text-align: center; }
+}
+
+/* ---------- панель инструментов страницы ---------- */
+
+.pf-toolbar {
+  background: #fff;
+  border-bottom: 1px solid var(--pf-line);
+  font-family: var(--pf-font);
+}
+
+.pf-toolbar-in {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 8px 24px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 49px;
+}
+
+.pf-toolbar .crumbs {
+  margin-left: auto;
+  font-size: 13.5px;
+  color: var(--pf-muted);
+}
+
+/* ---------- подвал ---------- */
+
+.pf-footer {
+  background: var(--pf-navy);
+  color: #aab6c8;
+  padding: 36px 0 30px;
+  font-size: 14px;
+  font-family: var(--pf-font);
+  margin-top: 0;
+}
+
+.pf-footer-in {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.pf-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+}
+.pf-footer-brand:hover { text-decoration: none; }
+.pf-footer-brand small {
+  display: block;
+  font-weight: 400;
+  color: #93a2b8;
+  font-size: 11.5px;
+  margin-top: 2px;
+}
+.pf-footer-brand .pf-mark { width: 34px; height: 34px; }
+
+.pf-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+}
+.pf-footer-links a { color: #cdd7e4; text-decoration: none; }
+.pf-footer-links a:hover { color: #fff; text-decoration: underline; }
+
+.pf-footer-note {
+  width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+  padding-top: 16px;
+  color: #8b9bb0;
+  font-size: 12.5px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  justify-content: space-between;
+}
+
+@media print {
+  .pf-header, .pf-toolbar, .pf-footer, .pf-toggle { display: none !important; }
+}
